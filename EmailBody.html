@@ -1,0 +1,130 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        /* General Body Style */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Main Email Container */
+        .email-container {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        /* Header Section */
+        .email-header {
+            background-color: #1e3c72;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+        }
+
+            .email-header h1 {
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+            }
+
+        /* Body Content */
+        .email-body {
+            padding: 20px 30px;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+            .email-body h2 {
+                color: #1e3c72;
+                margin-bottom: 10px;
+            }
+
+            .email-body p {
+                margin: 10px 0;
+            }
+
+            .email-body .highlight {
+                font-weight: bold;
+                color: #4caf50;
+            }
+
+            /* Action Button */
+            .email-body .button {
+                display: inline-block;
+                background-color: #1e3c72;
+                color: #ffffff;
+                text-decoration: none;
+                padding: 10px 20px;
+                border-radius: 5px;
+                margin-top: 20px;
+            }
+
+                .email-body .button:hover {
+                    background-color: #14558b;
+                }
+
+        /* Footer Section */
+        .email-footer {
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            color: #777777;
+        }
+
+            .email-footer a {
+                color: #1e3c72;
+                text-decoration: none;
+            }
+
+                .email-footer a:hover {
+                    text-decoration: underline;
+                }
+
+        /* Responsive Design */
+        @media only screen and (max-width: 600px) {
+            .email-container {
+                width: 100%;
+            }
+
+            .email-body {
+                padding: 15px;
+            }
+
+                .email-body .button {
+                    padding: 10px 15px;
+                }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <!-- Header Section -->
+        <div class="email-header">
+            <h1>Password Reset Request</h1>
+        </div>
+
+        <!-- Body Section -->
+        <div class="email-body">
+            <h2>Hi {UserName},</h2>
+            <p>We received a request to reset your password. Please use the code below to reset your password.</p>
+            <p class="highlight">{message}</p>
+            <p>If you didn’t request this, please ignore this email or contact support.</p>
+        </div>
+
+        <!-- Footer Section -->
+        <div class="email-footer">
+            <p>Thank you,</p>
+            <p>The Reconciliation Team</p>
+        </div>
+    </div>
+</body>
+</html>
+
